@@ -1,0 +1,1 @@
+* All input textures will be processed as sRGB color space if such platform has support. So make sure you created all textures in sRGB. Otherwise if platform supports but input texture is not in sRGB, then textures will be displayed on screen with more brightness.
